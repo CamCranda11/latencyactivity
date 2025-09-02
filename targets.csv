@@ -1,0 +1,11 @@
+Region,IP Address,Service / Location
+North America,162.159.44.195,Cloudflare (USA)
+North America,66.249.64.108,Google (USA)
+South America,190.93.246.1,Cloudflare (Brazil)
+Europe,8.8.8.8,Google DNS (Global)
+Europe,1.1.1.1,Cloudflare DNS (Global)
+Asia,203.119.25.1,NIXI (India)
+Asia,210.61.132.1,TWNIC (Taiwan)
+Africa,196.25.1.1,Telkom SA (South Africa)
+Middle East,185.37.37.37,Etisalat (UAE)
+Oceania,139.130.4.5,Telstra (Australia)
